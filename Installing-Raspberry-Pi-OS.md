@@ -1,4 +1,3 @@
-# Installing Raspberry Pi OS
 
 To get started with Raspberry Pi you will need to install an Operating System for the OS. This can range from the official Raspberry Pi OS, Retro pi for retro game emulator, and many other Open Source project such as Octoprint for remote control 3D Printer or even a custom OS.
 
